@@ -1,0 +1,67 @@
+.simulation-management {
+    padding: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .form-group input, .form-group select {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .btn-save {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+  }
+  
+  .btn-save:hover {
+    background-color: #0056b3;
+  }
+  
+  .message {
+    margin-top: 10px;
+    color: green;
+  }
+  
+  .simulations-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .simulations-table th, .simulations-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+  
+  .simulations-table th {
+    background-color: #f4f4f4;
+    text-align: left;
+    font-weight: bold;
+  }
+  
+  .simulations-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .simulations-table tr:hover {
+    background-color: #f1f1f1;
+  }
+  

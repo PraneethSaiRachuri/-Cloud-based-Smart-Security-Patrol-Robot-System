@@ -1,0 +1,163 @@
+/* General Styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to bottom, #e8f5e9, #c8e6c9); /* Light green gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box; /* Ensure consistent box model */
+}
+
+/* Signup Container */
+.signup-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1);
+  animation: slide-in 0.6s ease-out;
+}
+
+/* Signup Title */
+.signup-container h2 {
+  font-size: 24px;
+  color: #004d40;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Input Group */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #00796b;
+  outline: none;
+  background-color: #e0f2f1;
+}
+
+.input-group select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.input-group i.icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00796b;
+  font-size: 16px;
+}
+
+/* Submit Button */
+.signup-button {
+  background: #00796b;
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: 600;
+}
+
+.signup-button:hover {
+  background: #004d40;
+}
+
+/* Error and Success Messages */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.success {
+  color: green;
+  font-size: 12px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Sign-In Text */
+.signin-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signin-text a {
+  color: #00796b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signin-text a:hover {
+  text-decoration: underline;
+}
+
+/* Footer (Optional if added) */
+footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #004d40;
+  font-size: 12px;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: #00796b;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes slide-in {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
